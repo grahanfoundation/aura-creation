@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aura Creation | Woollen rangoli mats, scented candles and festive baby dresses</title>
+<meta name="description" content="Woollen rangoli mats, scented flower candles, hair bows and festive baby dresses by Shraddha Chavan. Bulk orders welcome, delivery across India. Order on WhatsApp.">
+<meta name="theme-color" content="#B3124A">
+<meta property="og:title" content="Aura Creation">
+<meta property="og:description" content="Flowers that never wilt: woollen rangoli mats, scented candles, hair bows and baby dresses. Delivery across India.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grahanfoundation.org/aura-creation/">
+<meta property="og:image" content="https://grahanfoundation.org/aura-creation/share.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Rozha;src:url(rozha.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Mukta;font-weight:400;src:url(mukta-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Mukta;font-weight:600;src:url(mukta-600.woff2) format("woff2");font-display:swap}
+:root{--rani:#B3124A;--sun:#F6B419;--leaf:#1E5A32;--deep:#8E0F3C;--ivory:#FFF6E4;--ink:#3E0A20}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.125rem/1.55 Mukta,system-ui,sans-serif;background:var(--ivory);color:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+h1,h2,.brand{font-family:Rozha,Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--ivory)}
+.in{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 1.125rem/1.2 Mukta,sans-serif;text-decoration:none;padding:18px 28px 16px;border-radius:99px;background:var(--sun);color:var(--ink)}
+.btn:hover{background:#FFC93F}
+
+/* toran: every coloured band ends in a door hanging */
+.band{position:relative;z-index:1;color:var(--ivory);background:var(--bg)}
+.toran{position:absolute;left:0;top:calc(100% - 1px);width:100%;height:72px;pointer-events:none;overflow:hidden}
+.toran svg{display:block;width:100%;height:72px}
+.toran .lf{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+
+header .in{padding:28px 0 52px}
+.brand{font-size:1.6rem;color:var(--sun)}
+h1{font-size:clamp(3.2rem,11.5vw,8.4rem);margin:56px 0 20px}
+header p{font-size:1.25rem;max-width:36ch;margin-bottom:28px}
+.hero{display:grid;grid-template-columns:repeat(2,1fr)}
+.hero img{aspect-ratio:4/5;object-fit:cover}
+.hero img:nth-child(n+3){display:none}
+@media(min-width:800px){.hero{grid-template-columns:repeat(4,1fr)}.hero img:nth-child(n+3){display:block}header .row{display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}header .row>*{margin-bottom:0}}
+
+.mat .in{padding:56px 0 48px;display:grid;gap:14px}
+.mat h2{font-size:clamp(2.6rem,8vw,5.2rem)}
+.mat p{max-width:48ch;font-size:1.2rem}
+.sunny{color:var(--ink)}
+.pics{display:grid;grid-template-columns:1fr;background:var(--ivory)}
+.pics figure{position:relative}
+.pics img{aspect-ratio:1;object-fit:cover}
+.pics figcaption{position:absolute;left:16px;bottom:16px;background:var(--ivory);padding:7px 16px 5px;border-radius:99px;font-weight:600}
+@media(min-width:700px){.mat .in{grid-template-columns:1.1fr 1fr;align-items:end;gap:48px}.pics{grid-template-columns:repeat(var(--n),1fr)}.pics img{aspect-ratio:4/5}.pics.two img{aspect-ratio:1}}
+
+.order{padding:84px 0 96px}
+.order h2{font-size:clamp(2.6rem,8vw,5rem);margin-bottom:12px}
+.order .in>p{max-width:50ch;margin-bottom:32px}
+fieldset{border:0;padding:0;margin-bottom:30px;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{cursor:pointer;padding:12px 20px 10px;border:2px solid var(--ink);border-radius:99px;font-weight:600;line-height:1.2}
+.chips label:hover{background:#F8E6C4}
+.chips input:checked+label{background:var(--leaf);border-color:var(--leaf);color:var(--ivory)}
+.chips input:focus-visible+label{outline:3px solid var(--rani);outline-offset:3px}
+.note{max-width:620px;background:#fff;border-radius:20px 20px 20px 4px;padding:20px 24px;margin-bottom:22px;font-size:1.2rem}
+.alt{margin-top:18px}
+
+footer .in{padding:64px 0 56px;display:grid;gap:36px}
+footer h2{font-size:clamp(2.2rem,6vw,3.6rem);color:var(--sun);margin-bottom:10px}
+@media(min-width:800px){footer .in{grid-template-columns:1.4fr 1fr;align-items:end}footer .hk{text-align:right}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toran .lf{animation:none}}
+</style>
+</head>
+<body>
+<header class="band dark" style="--bg:var(--rani)" data-t="#B3124A,#F6B419,#1E5A32,#0F3B20"><div class="in">
+ <div class="brand">Aura Creation</div>
+ <h1>Flowers that never wilt</h1>
+ <div class="row"><p>Rangoli in wool, roses in wax, tulips in satin. Made for festivals, gifts and little girls.</p>
+ <a class="btn" href="#order">Order on WhatsApp</a></div>
+</div></header>
+<div class="hero">
+ <img src="lotus.jpg" width="1080" height="1360" alt="Pink lotus worked into a woollen rangoli mat">
+ <img src="rose.jpg" width="1080" height="1360" alt="Glass candle topped with red wax roses">
+ <img src="bow.jpg" width="1080" height="1360" alt="Green satin hair bow with pearl strings and satin tulip buds">
+ <img src="dress-green.jpg" width="1080" height="1360" alt="Green and gold baby dress with a flared skirt">
+</div>
+
+<main>
+<section class="band mat dark" style="--bg:var(--leaf)" data-t="#1E5A32,#F6B419,#B3124A,#7E0A33"><div class="in">
+ <h2>In wool</h2><p>Rangoli mats you lay down in seconds and use again next festival. Corner, border and half-flower shapes, plus torans for the door and aasans for the puja.</p>
+</div></section>
+<div class="pics two" style="--n:2">
+ <figure><img src="mat.jpg" width="1080" height="1360" loading="lazy" alt="Long woollen rangoli mat with a red flower, buds and leaves"><figcaption>Flower rangoli mat</figcaption></figure>
+ <figure><img src="lotus.jpg" width="1080" height="1360" loading="lazy" alt="Lotus mat with pink petals and green leaves"><figcaption>Lotus chaurang aasan</figcaption></figure>
+</div>
+
+<section class="band mat sunny" style="--bg:var(--sun)" data-t="#F6B419,#B3124A,#8E0F3C,#5E0726"><div class="in">
+ <h2>In wax</h2><p>Scented candles shaped like the flowers you would have bought. Light them, or give them as a bouquet.</p>
+</div></section>
+<div class="pics" style="--n:3">
+ <figure><img src="rose.jpg" width="1080" height="1360" loading="lazy" alt="Red and white layered candle in a glass, topped with wax roses"><figcaption>Rose glass candle</figcaption></figure>
+ <figure><img src="tulip.jpg" width="1080" height="1360" loading="lazy" alt="Tulip and rose candles on sticks, wrapped in net and green ribbon"><figcaption>Tulip and rose bouquet</figcaption></figure>
+ <figure><img src="marigold.jpg" width="1080" height="1190" loading="lazy" alt="Tea light candles decorated with wax marigolds"><figcaption>Marigold tea lights</figcaption></figure>
+</div>
+
+<section class="band mat dark" style="--bg:var(--rani)" data-t="#B3124A,#F6B419,#1E5A32,#0F3B20"><div class="in">
+ <h2>For little girls</h2><p>Festive dresses, satin bows, and halwa jewellery sets for her Sankranti.</p>
+</div></section>
+<div class="pics" style="--n:3">
+ <figure><img src="dress-red.jpg" width="1080" height="1360" loading="lazy" alt="Red baby dress with woven gold flowers and ruffled sleeves"><figcaption>Baby dresses</figcaption></figure>
+ <figure><img src="bow-pink.jpg" width="900" height="875" loading="lazy" alt="Pink satin hair bow with pearl corners"><figcaption>Hair bows</figcaption></figure>
+ <figure><img src="halwa.jpg" width="900" height="1092" loading="lazy" alt="White beaded jewellery set with pink flowers: crown, necklace and bracelets"><figcaption>Halwa jewellery</figcaption></figure>
+</div>
+
+<section class="order" id="order"><div class="in">
+ <h2>What would you like?</h2>
+ <p>Tap everything you are interested in. Your message opens in WhatsApp, ready to send, and Shraddha replies with designs and prices.</p>
+ <form id="f">
+  <fieldset><legend>I want</legend><div class="chips" id="items"></div></fieldset>
+  <fieldset><legend>How many?</legend><div class="chips" id="qty"></div></fieldset>
+  <div class="note" id="note" aria-live="polite"></div>
+  <button class="btn" type="submit">Send on WhatsApp</button>
+  <p class="alt">Prefer Instagram? <a href="https://ig.me/m/parampara_begins" target="_blank" rel="noopener">Message @parampara_begins</a></p>
+ </form>
+</div></section>
+</main>
+
+<footer class="dark" style="background:var(--deep);color:var(--ivory)"><div class="in">
+ <div><h2>Made by Shraddha Chavan</h2>Bulk orders welcome. Delivery across India.<br><a href="https://www.instagram.com/parampara_begins/" target="_blank" rel="noopener">@parampara_begins</a> on Instagram</div>
+ <div class="hk">Powered by <b>Project Hirkani</b><br><a href="https://www.instagram.com/projecthirkani/" target="_blank" rel="noopener">@projecthirkani</a><br>Free websites, videos and banners for businesses run by women</div>
+</div></footer>
+
+<script>
+function hang(){document.querySelectorAll('[data-t]').forEach(b=>{
+ const [bg,bead,lf,dk]=b.dataset.t.split(','),W=b.clientWidth,n=Math.max(7,Math.round(W/74)),w=W/n;let o='';
+ for(let i=0;i<=n;i++)o+=`<g transform="translate(${i*w} 0)"><g class="lf" style="animation-delay:${-i*.45}s"><path d="M0 0C22 7 22 42 0 66C-22 42 -22 7 0 0Z" fill="${dk}"/><path d="M0 7C14 13 14 39 0 55C-14 39 -14 13 0 7Z" fill="${lf}"/></g></g>`;
+ for(let i=0;i<n;i++)o+=`<path d="M${i*w} 0a${w/2} 24 0 0 0 ${w} 0z" fill="${bg}"/>`;
+ for(let i=0;i<=n;i++)o+=`<circle cx="${i*w}" cy="8" r="6.5" fill="${bead}"/>`;
+ let t=b.querySelector('.toran');if(!t){t=document.createElement('div');t.className='toran';t.setAttribute('aria-hidden','true');b.append(t)}
+ t.innerHTML=`<svg viewBox="0 0 ${W} 72">${o}</svg>`})}
+hang();let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;hang()}});
+const $=i=>document.getElementById(i);
+const I=['Rangoli mat','Toran','Aasan','Scented candles','Candle bouquet','Tea lights','Baby dress','Hair bows','Halwa jewellery'],
+ M=['a rangoli mat','a toran','an aasan','scented candles','a candle bouquet','tea lights','a baby dress','hair bows','halwa jewellery'],
+ B=['rangoli mats','torans','aasans','scented candles','candle bouquets','tea lights','baby dresses','hair bows','halwa jewellery'],
+ Q=['Just for me','A few for gifting','Bulk order'];
+$('items').innerHTML=I.map((x,i)=>`<input type="checkbox" name="i" id="i${i}" value="${i}"${i?'':' checked'}><label for="i${i}">${x}</label>`).join('');
+$('qty').innerHTML=Q.map((x,i)=>`<input type="radio" name="q" id="q${i}" value="${i}"${i?'':' checked'}><label for="q${i}">${x}</label>`).join('');
+let msg='';
+function upd(){const q=+document.querySelector('[name=q]:checked').value,s=[...document.querySelectorAll('[name=i]:checked')].map(e=>(q?B:M)[e.value]);
+ const l=s.length>1?s.slice(0,-1).join(', ')+' and '+s.at(-1):s[0]||'your handmade items';
+ msg=`Hi Shraddha! I saw your website. I'm interested in ${l}${['','. I need a few for gifting',', as a bulk order'][q]}. Could you share designs and prices?`;$('note').textContent=msg}
+$('f').addEventListener('change',upd);upd();
+$('f').addEventListener('submit',e=>{e.preventDefault();window.open('https://wa.me/919850619612?text='+encodeURIComponent(msg),'_blank','noopener')});
+</script>
+</body>
+</html>
